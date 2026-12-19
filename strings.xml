@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis Companion</string>
+    <string name="accessibility_service_label">Jarvis Companion Automation</string>
+    <string name="accessibility_service_description">Executes only user-approved tap, scroll, typing, and navigation commands sent from your paired Jarvis AI website. Never monitors your screen silently or bypasses Android security.</string>
+</resources>

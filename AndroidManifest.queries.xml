@@ -1,0 +1,23 @@
+<!-- Add inside <manifest> in android/app/src/main/AndroidManifest.xml (required for Android 11+ package visibility) -->
+<queries>
+    <package android:name="com.google.android.youtube" />
+    <package android:name="com.whatsapp" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.facebook.katana" />
+    <package android:name="org.telegram.messenger" />
+    <package android:name="com.spotify.music" />
+    <package android:name="com.google.android.apps.maps" />
+    <package android:name="com.android.dialer" />
+    <package android:name="com.google.android.apps.messaging" />
+    <package android:name="com.zeptoconsumerapp" />
+    <package android:name="me.zepeto.main" />
+
+    <intent>
+        <action android:name="android.intent.action.DIAL" />
+        <data android:scheme="tel" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.SENDTO" />
+        <data android:scheme="sms" />
+    </intent>
+</queries>

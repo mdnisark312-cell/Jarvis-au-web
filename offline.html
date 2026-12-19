@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#030509" />
+    <title>Offline · Jarvis AI</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: radial-gradient(circle at 50% 25%, rgba(14, 165, 233, 0.18), transparent 55%), #030509;
+        color: #f1f5f9;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        text-align: center;
+      }
+      .card {
+        width: 100%;
+        max-width: 420px;
+        padding: 36px 28px;
+        border-radius: 14px;
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        background: rgba(6, 11, 20, 0.94);
+        box-shadow: 0 0 40px rgba(14, 165, 233, 0.14);
+      }
+      .core {
+        width: 84px;
+        height: 84px;
+        margin: 0 auto 20px;
+        border-radius: 9999px;
+        border: 2px solid #38bdf8;
+        box-shadow: 0 0 28px rgba(56, 189, 248, 0.45), inset 0 0 18px rgba(56, 189, 248, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .core::after {
+        content: '';
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, #e0f2fe 0%, #38bdf8 60%, #0284c7 100%);
+        box-shadow: 0 0 18px #38bdf8;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #7dd3fc;
+      }
+      p {
+        margin: 0 0 22px;
+        font-size: 14px;
+        line-height: 1.55;
+        color: #cbd5e1;
+      }
+      .hint {
+        font-size: 12px;
+        color: #94a3b8;
+        margin-bottom: 24px;
+      }
+      button {
+        padding: 11px 24px;
+        border: none;
+        border-radius: 8px;
+        background: #38bdf8;
+        color: #030509;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #7dd3fc;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="core" aria-hidden="true"></div>
+      <h1>Jarvis AI · Offline</h1>
+      <p>
+        You are currently offline. Internet connection is required for live AI
+        conversation, voice synthesis, and web searches.
+      </p>
+      <p class="hint">
+        आप अभी ऑफलाइन हैं। इंटरनेट वापस आते ही दोबारा प्रयास करें।
+      </p>
+      <button type="button" onclick="window.location.reload()">Retry Connection</button>
+    </div>
+  </body>
+</html>
